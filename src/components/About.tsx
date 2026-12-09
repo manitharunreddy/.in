@@ -65,6 +65,36 @@ export const About: React.FC = () => {
           </p>
         </div>
 
+        {/* Portfolio Showcase Banner */}
+        <motion.figure
+          initial={{ opacity: 0, y: 16 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5 }}
+          className="mb-12 rounded-2xl overflow-hidden bg-dark-900/90 border border-slate-800/90 shadow-2xl shadow-black/50 group"
+        >
+          <div className="relative aspect-[3/1] w-full overflow-hidden">
+            <img
+              src={PERSONAL_INFO.bannerImage}
+              alt={PERSONAL_INFO.bannerImageAlt}
+              width={2172}
+              height={724}
+              loading="lazy"
+              decoding="async"
+              className="w-full h-full object-cover object-center group-hover:scale-[1.01] transition-transform duration-500"
+            />
+            <div className="pointer-events-none absolute inset-0 ring-1 ring-inset ring-white/10" />
+          </div>
+          <figcaption className="px-5 py-3 bg-dark-950/90 border-t border-slate-800/80 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-400">
+            <span className="font-medium text-slate-300">
+              {PERSONAL_INFO.fullName} — {PERSONAL_INFO.role}
+            </span>
+            <span className="font-mono text-[11px] text-cyan-400">
+              Web Development • React & Node.js • Backend APIs • Problem Solving
+            </span>
+          </figcaption>
+        </motion.figure>
+
         {/* Narrative & Focus Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-16">
           
@@ -76,12 +106,23 @@ export const About: React.FC = () => {
             transition={{ duration: 0.5 }}
             className="lg:col-span-7 bg-dark-900/90 rounded-2xl p-6 sm:p-8 border border-slate-800 backdrop-blur-md shadow-xl space-y-5"
           >
-            <div className="flex items-center gap-3 pb-4 border-b border-slate-800/80">
-              <div className="w-10 h-10 rounded-xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-cyan-400">
-                <Code className="w-5 h-5" />
+            <div className="flex items-center gap-4 pb-4 border-b border-slate-800/80">
+              <div className="w-12 h-12 rounded-xl overflow-hidden border border-cyan-500/40 bg-white flex-shrink-0 shadow-md">
+                <img
+                  src={PERSONAL_INFO.profileImage}
+                  alt={PERSONAL_INFO.profileImageAlt}
+                  width={1100}
+                  height={1429}
+                  loading="lazy"
+                  decoding="async"
+                  className="w-full h-full object-cover object-top"
+                />
               </div>
               <div>
-                <h3 className="text-lg font-bold text-white">Full-Stack Software Engineer</h3>
+                <h3 className="text-lg font-bold text-white flex items-center gap-2">
+                  <span>Full-Stack Software Engineer</span>
+                  <Code className="w-4 h-4 text-cyan-400" />
+                </h3>
                 <p className="text-xs font-mono text-slate-400">Based in Hyderabad, Telangana, India</p>
               </div>
             </div>

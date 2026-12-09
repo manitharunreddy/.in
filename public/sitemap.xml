@@ -1,16 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
   <url>
     <loc>https://manitharunreddy.in/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://manitharunreddy.in/manitharun-reddy-full-stack-developer.png</image:loc>
+      <image:title>Manitharun Reddy Thallapureddy - Full-Stack Software Engineer</image:title>
+      <image:caption>Portrait of Manitharun Reddy Thallapureddy, Full-Stack Software Engineer based in Hyderabad, India.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://manitharunreddy.in/manitharun-reddy-software-engineer-portfolio-banner.png</image:loc>
+      <image:title>Manitharun Reddy Software Engineer Portfolio Banner</image:title>
+      <image:caption>Manitharun Reddy Full Stack Developer banner featuring Web Development, React and Node.js, Backend APIs, and Problem Solving.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://manitharunreddy.in/resume.pdf</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 </urlset>
-

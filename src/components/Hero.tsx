@@ -77,19 +77,32 @@ export const Hero: React.FC = () => {
             </div>
 
             {/* Main Title & Role */}
-            <div className="space-y-3">
-              <h2 className="text-sm sm:text-base font-mono uppercase tracking-widest text-cyan-400 font-semibold">
-                Hi, I'm
-              </h2>
-              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-tight">
-                Manitharun Reddy{' '}
-                <span className="bg-gradient-to-r from-cyan-400 via-blue-400 to-violet-400 bg-clip-text text-transparent">
-                  Thallapureddy
-                </span>
-              </h1>
-              <p className="text-xl sm:text-2xl font-semibold text-slate-300 font-sans">
-                Full-Stack Software Engineer
-              </p>
+            <div className="flex flex-col sm:flex-row sm:items-center gap-5">
+              <div className="relative flex-shrink-0 w-20 h-20 sm:w-24 sm:h-24 rounded-2xl overflow-hidden border-2 border-cyan-500/40 shadow-lg shadow-cyan-950/50 bg-white">
+                <img
+                  src={PERSONAL_INFO.profileImage}
+                  alt={PERSONAL_INFO.profileImageAlt}
+                  width={1100}
+                  height={1429}
+                  loading="eager"
+                  decoding="async"
+                  className="w-full h-full object-cover object-top"
+                />
+              </div>
+              <div className="space-y-1.5">
+                <h2 className="text-sm sm:text-base font-mono uppercase tracking-widest text-cyan-400 font-semibold">
+                  Hi, I'm
+                </h2>
+                <h1 className="text-4xl sm:text-5xl lg:text-[3.4rem] font-extrabold tracking-tight text-white leading-tight">
+                  Manitharun Reddy{' '}
+                  <span className="bg-gradient-to-r from-cyan-400 via-blue-400 to-violet-400 bg-clip-text text-transparent">
+                    Thallapureddy
+                  </span>
+                </h1>
+                <p className="text-xl sm:text-2xl font-semibold text-slate-300 font-sans">
+                  Full-Stack Software Engineer
+                </p>
+              </div>
             </div>
 
             {/* Introduction Statement */}
