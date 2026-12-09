@@ -163,7 +163,7 @@ export const EXPERIENCE: ExperienceItem = {
   company: "Young Minds Technology Solutions Pvt. Ltd.",
   role: "Full-Stack Web Developer",
   location: "Tirupati, India",
-  period: "27 October 2022 – 2 November 2026",
+  period: "27 October 2022 – 31 October 2026",
   summary: "Engineered and maintained mission-critical enterprise web applications, offline-first POS systems, multi-tenant B2B platforms, government procurement systems, and desktop hardware bridges over 4 years.",
   bulletPoints: [
     {
